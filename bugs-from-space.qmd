@@ -1,0 +1,11 @@
+---
+title: "Bugs from Space"
+author: "Rilquer Mascarenhas"
+format: html
+editor: visual
+---
+
+## Intro
+
+Commented code for data analysis of Bugs from Space project.
+
